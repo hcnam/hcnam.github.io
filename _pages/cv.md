@@ -81,7 +81,7 @@ Academic Service
 * Artifact Evaluation Committee
   * IEEE S&P 2027
   * NDSS 2027
-  * ACM CCS 2026
+  * ACM CCS 2026 (🏆 Top Artifact Reviewer)
   * USENIX Security 2026
   * ACM CCS 2025 (🏆 Distinguished Artifact Reviewer)
 
@@ -89,6 +89,7 @@ Academic Service
 
 Awards and Honors
 ======
+* Top Artifact Reviewers Award, ACM CCS (2026)
 * Distinguished Artifact Reviewers Award, ACM CCS (2025)
 * Best Teaching Assistant Award, School of Computing, KAIST (2022)
 * KAIST Scholarship, KAIST (2021-present)
