@@ -4,7 +4,6 @@ title: "Fork State-Aware Differential Fuzzing for Blockchain Consensus Implement
 collection: publications
 category: conferences
 permalink: /publication/kim-icse25/
-excerpt: "We introduce Forky, a fork state-aware differential fuzzing framework for finding semantic discrepancies in blockchain consensus implementations. We test Forky on Bitcoin and Ethereum, which are the representatives of the two major blockchain consensus algorithm families, PoW and PoS consensus algorithms."
 date: 2025-04-27
 venue: "IEEE/ACM International Conference on Software Engineering (ICSE)"
 location: "Ottawa, ON, Canada"

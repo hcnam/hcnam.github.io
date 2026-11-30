@@ -4,7 +4,6 @@ title: "On the Security Risks of Memory Adaptation and Augmentation in Data-plan
 collection: publications
 category: conferences
 permalink: /publication/nam-ndss26/
-excerpt: "We introduce 'Heracles attack' that uncover security risks in adaptive data-plane DoS defenses in programmable switches, and propose a new sketch mechnaism 'Shield' to mitigate Heracles attack."
 date: 2026-02-24
 venue: "Network and Distributed System Security Symposium (NDSS)"
 location: "San Diego, CA, USA"

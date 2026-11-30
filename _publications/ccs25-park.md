@@ -4,7 +4,6 @@ title: "On Frontrunning Risks in Batch-Order Fair Systems for Blockchains"
 collection: publications
 category: conferences
 permalink: /publication/park-ccs25/
-excerpt: "We examine frontrunning risks in batch-order fair blockchain systems (like Themis [CCS'23]) and propose the 'Ambush attack' that enables frontrunning attacks that remain possible despite fair-ordering guarantees."
 date: 2025-10-13
 venue: "ACM SIGSAC Conference on Computer and Communications Security (CCS)"
 location: "Taipei, Taiwan"

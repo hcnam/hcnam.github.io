@@ -6,7 +6,6 @@ category: conferences
 permalink: /publication/baek-fc22/
 date: 2022-05-01
 venue: "Financial Cryptography and Data Security (FC)"
-excerpt: "We re-evaluates claims that Bitcoin has slow block propagation. We show that block synchronization is actually fast enough, and that previous slow-propagation claims stemmed from bugs and limits in monitoring tools. We finally ask several open-ended questions regarding the technical and ethical issues around monitoring blockchain networks."
 location: "St. George's, Grenada"
 abbr: "FC"
 tier: "A"
