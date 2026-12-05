@@ -89,7 +89,7 @@ Academic Service
 
 Awards and Honors
 ======
-* Top Artifact Reviewers Award, ACM CCS (2026)
+* Top Artifact Reviewer Award, ACM CCS (2026)
 * Distinguished Artifact Reviewers Award, ACM CCS (2025)
 * Best Teaching Assistant Award, School of Computing, KAIST (2022)
 * KAIST Scholarship, KAIST (2021-present)
