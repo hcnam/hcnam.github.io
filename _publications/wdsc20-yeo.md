@@ -9,7 +9,7 @@ venue: "Workshop on Dependable and Secure Computing (WDSC)"
 abbr: "WDSC"
 tier: "Others"
 authors: "Seunghyun Yeo, Seunggyun Lee, Jaewon Park, **Hocheol Nam**, and Seehwan Yoo"
-excerpt: "SGX를 활용한 공유데이터 보호기법"
+subtitle: "SGX를 활용한 공유데이터 보호기법"
 ---
 
 Presented in August 2020.

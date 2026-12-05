@@ -9,7 +9,7 @@ venue: "KICS Summer Conference (KICS-S)"
 abbr: "KICS-S"
 tier: "Others"
 authors: "Seunggyun Lee, Seunghyun Yeo, Jaewon Park, **Hocheol Nam**, and Seehwan Yoo"
-excerpt: "VM 마이그레이션시 SGX 원격 인증 기술을 활용한 플랫폼 인증 기술 분석"
+subtitle: "VM 마이그레이션시 SGX 원격 인증 기술을 활용한 플랫폼 인증 기술 분석"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10499050"
 ---
 

@@ -9,7 +9,7 @@ venue: "KIISE Korea Computer Congress (KCC)"
 abbr: "KCC"
 tier: "Others"
 authors: "Dong Hyeok Kim, **Hocheol Nam**, Seungjin Baek, and Min Suk Kang"
-excerpt: "적응적인 네트워크 기능 개발을 위한 Open RAN 데이터 평면 구조 제안"
+subtitle: "적응적인 네트워크 기능 개발을 위한 Open RAN 데이터 평면 구조 제안"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862199"
 ---
 

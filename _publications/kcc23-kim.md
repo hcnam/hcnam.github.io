@@ -9,7 +9,7 @@ venue: "KIISE Korea Computer Congress (KCC)"
 abbr: "KCC"
 tier: "Others"
 authors: "Dong Hyeok Kim, **Hocheol Nam**, Seungjin Baek, and Min Suk Kang"
-excerpt: "Open RAN 구현 실험을 위한 환경 구축"
+subtitle: "Open RAN 구현 실험을 위한 환경 구축"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488379"
 ---
 

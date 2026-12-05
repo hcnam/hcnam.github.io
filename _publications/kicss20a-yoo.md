@@ -9,7 +9,7 @@ venue: "KICS Summer Conference (KICS-S)"
 abbr: "KICS-S"
 tier: "Others"
 authors: "Seehwan Yoo, Seunggyun Lee, Seunghyun Yeo, Jaewon Park, and **Hocheol Nam**"
-excerpt: "안전한 클라우드 컴퓨팅 환경을 위한 보안 인클레이브와 VM 마이그레이션"
+subtitle: "안전한 클라우드 컴퓨팅 환경을 위한 보안 인클레이브와 VM 마이그레이션"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10499046"
 ---
 

@@ -50,9 +50,9 @@
       {% if publication.venue %}<em>{{ publication.venue }}</em>{% endif %}{% if publication.location %}, {{ publication.location }}{% endif %}{% if publication.venue or publication.location %}, {% endif %}{{ publication_year }}
     </div>
 
-    {% if publication.excerpt %}
+    {% if publication.subtitle %}
       <div class="publication__summary" itemprop="description">
-        {{ publication.excerpt | markdownify }}
+        {{ publication.subtitle | markdownify }}
       </div>
     {% endif %}
 

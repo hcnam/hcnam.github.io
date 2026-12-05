@@ -9,7 +9,7 @@ venue: "KIISE Korea Computer Congress (KCC)"
 abbr: "KCC"
 tier: "Others"
 authors: "**Hocheol Nam**, Seunggyun Lee, Jaewon Park, and Seehwan Yoo"
-excerpt: "가상 SGX를 포함한 VM 마이그레이션 기법의 비교 분석"
+subtitle: "가상 SGX를 포함한 VM 마이그레이션 기법의 비교 분석"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09874734"
 ---
 

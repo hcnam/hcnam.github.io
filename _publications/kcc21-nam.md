@@ -9,7 +9,7 @@ venue: "KIISE Korea Computer Congress (KCC)"
 abbr: "KCC"
 tier: "Others"
 authors: "**Hocheol Nam**, Seunggyun Lee, and Seehwan Yoo"
-excerpt: "개인정보 보호를 위한 안전한 기계학습 시스템의 비교 분석"
+subtitle: "개인정보 보호를 위한 안전한 기계학습 시스템의 비교 분석"
 dbpia: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583213"
 ---
 
