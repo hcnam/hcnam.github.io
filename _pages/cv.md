@@ -76,8 +76,9 @@ Academic Service
   * ACM CCS (Poster Session) 2026
   * ACM CCS (Poster/Demonstration Sessions) 2025
 * Reviewer
-  * IEEE Transactions on Dependable and Secure Computing (TDSC) [since 2025]
-  * ACM Transactions on Privacy and Security (TOPS) [since 2026]
+  * IEEE Transactions on Dependable and Secure Computing (TDSC) 2025, 2026
+  * ACM Transactions on Privacy and Security (TOPS) 2026
+  * IEEE Transactions on Emerging Topics in Computing (TETC) 2026
 * Artifact Evaluation Committee
   * IEEE S&P 2027
   * NDSS 2027
